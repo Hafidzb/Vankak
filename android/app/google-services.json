@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "811019146013",
+    "project_id": "vankak-01",
+    "storage_bucket": "vankak-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811019146013:android:8fdad1f3ea8051a7bf47f4",
+        "android_client_info": {
+          "package_name": "com.example.vankak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDui9yFrx6Uo19uX6b08nim5n2IZ4v9fdo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
